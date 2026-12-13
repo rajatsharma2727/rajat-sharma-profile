@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajat Sharma — Operations Manager (Aley Group) | Rajat Talks | PRO Red Drops Blood Society</title>
+
+  <!-- Google Fonts: Inter for UI clarity & Playfair Display for executive headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            obsidian: '#0c0d10',
+            surface: '#14161b',
+            elevated: '#1b1e26',
+            cream: '#f5f2eb',
+            muted: '#a6a198',
+            gold: '#d4af37',
+            goldBright: '#e8c558',
+            crimson: '#d93848',
+          },
+          boxShadow: {
+            goldGlow: '0 0 28px rgba(212, 175, 55, 0.22)',
+            cardDepth: '0 18px 40px -15px rgba(0, 0, 0, 0.7)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0c0d10;
+      color: #f5f2eb;
+      overflow-x: hidden;
+    }
+
+    .exec-card {
+      background: linear-gradient(155deg, rgba(27, 30, 38, 0.94) 0%, rgba(20, 22, 27, 0.98) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.18);
+      box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.7);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .exec-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(212, 175, 55, 0.45);
+      box-shadow: 0 22px 46px -14px rgba(0, 0, 0, 0.8), 0 0 24px rgba(212, 175, 55, 0.12);
+    }
+
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.45), transparent);
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.6s ease-out both;
+    }
+  </style>
+</head>
+
+<body class="bg-obsidian text-cream antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Hidden File Input for Uploading / Replacing Avatar & Gallery Photos -->
+  <input type="file" id="photoUploadInput" accept="image/*" class="hidden" />
+  <!-- Hidden Multi-File Input for Adding Multiple Photos to the Carousel Gallery -->
+  <input type="file" id="multiPhotoUploadInput" accept="image/*" multiple class="hidden" />
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-obsidian/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-gold/45 bg-elevated font-serif text-base font-bold text-gold shadow-goldGlow transition group-hover:scale-105">
+          RS
+        </div>
+        <div>
+          <span class="block font-serif text-base font-bold tracking-tight text-cream sm:text-lg">
+            Rajat Sharma
+          </span>
+          <span class="block text-[11px] font-medium tracking-wider text-gold uppercase">
+            Aley Group • Rajat Talks • Red Drops
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-xs font-medium text-muted lg:flex xl:text-sm">
+        <a href="#about" class="transition hover:text-gold">Profile</a>
+        <a href="#ventures" class="transition hover:text-gold">Ventures &amp; NGO</a>
+        <a href="#rajat-talks" class="transition hover:text-gold">Rajat Talks</a>
+        <a href="#gallery" class="transition hover:text-gold">Photos</a>
+        <a href="#contact" class="transition hover:text-gold">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          type="button"
+          onclick="downloadVCard()"
+          class="hidden items-center gap-1.5 rounded-xl border border-gold/35 bg-elevated px-3.5 py-2 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold sm:inline-flex">
+          <svg class="h-3.5 w-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 18h16" />
+          </svg>
+          Save vCard
+        </button>
+        <a
+          href="#contact"
+          class="inline-flex items-center gap-1.5 rounded-xl bg-gold px-4 py-2 text-xs font-semibold text-obsidian shadow-goldGlow transition hover:bg-goldBright">
+          Connect
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         HERO SECTION: EXECUTIVE PROFILE & INTERACTIVE AVATAR
+    ========================================================== -->
+    <section id="about" class="relative overflow-hidden pt-10 pb-16 sm:pt-14 lg:pt-20 lg:pb-24">
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-gold/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-40 right-0 h-72 w-72 rounded-full bg-crimson/10 blur-3xl"></div>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+
+          <!-- Left Column: Identity, Roles, Social Links & Displayed Contact Details -->
+          <div class="animate-fade-up space-y-6 lg:col-span-7">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-elevated px-3.5 py-1 text-xs font-semibold text-gold">
+                <span class="h-2 w-2 rounded-full bg-gold"></span>
+                Operations Manager • Aley Group
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-surface px-3 py-1 text-xs font-medium text-cream">
+                Rajat Talks (@officialrajattalks)
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-crimson/45 bg-crimson/15 px-3 py-1 text-xs font-semibold text-cream">
+                <span class="h-2 w-2 rounded-full bg-crimson"></span>
+                PRO • Red Drops Blood Society
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
+                Executive Digital Profile &amp; Network Hub
+              </p>
+              <h1 class="font-serif text-4xl font-bold tracking-tight text-cream sm:text-5xl lg:text-6xl">
+                Rajat Sharma
+              </h1>
+              <p class="text-lg font-medium text-cream/90 sm:text-xl">
+                Operations Manager at <span class="text-gold font-semibold">Aley Group</span>, Host of <span class="text-gold font-semibold">Rajat Talks</span> &amp; <span class="text-crimson font-semibold">PRO at Red Drops Blood Society</span>.
+              </p>
+            </div>
+
+            <p class="max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+              Building a high-trust professional and community network while leading multi-vertical operations across <strong class="text-cream">Aley Group</strong>—including <strong class="text-cream">Aley Group of Industries</strong>, <strong class="text-cream">Homeo Pack Private Limited</strong>, <strong class="text-cream">Modern Plastic</strong>, <strong class="text-cream">Ahil Industries</strong>, <strong class="text-cream">The Style Zone</strong>, and kidswear brand <strong class="text-cream">Stripling Paris</strong>—alongside creator outreach on <strong class="text-cream">Rajat Talks</strong> and community blood support as PRO at <strong class="text-cream">Red Drops Blood Society</strong>.
+            </p>
+
+            <!-- Displayed Contact Number & Email ID with One-Click Copy + WhatsApp Link -->
+            <div class="space-y-3 pt-1">
+              <div class="grid gap-3 sm:grid-cols-2">
+                <!-- Contact Number Box -->
+                <div class="flex items-center justify-between gap-3 rounded-2xl border border-gold/30 bg-elevated/90 px-4 py-3">
+                  <div class="min-w-0">
+                    <span class="block text-[11px] font-semibold tracking-wider text-gold uppercase">Contact No.</span>
+                    <span id="heroPhoneText" class="mt-0.5 block truncate text-base font-bold text-cream">8894412727</span>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="copyText('8894412727', 'Contact number 8894412727 copied')"
+                    class="shrink-0 rounded-xl bg-gold px-3.5 py-2 text-xs font-semibold text-obsidian shadow-goldGlow transition hover:bg-goldBright">
+                    Copy No.
+                  </button>
+                </div>
+
+                <!-- Email ID Box -->
+                <div class="flex items-center justify-between gap-3 rounded-2xl border border-gold/30 bg-elevated/90 px-4 py-3">
+                  <div class="min-w-0">
+                    <span class="block text-[11px] font-semibold tracking-wider text-gold uppercase">Mail ID</span>
+                    <span id="heroEmailText" class="mt-0.5 block truncate text-sm font-bold text-cream">sharmarajat2727@gmail.com</span>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="copyText('sharmarajat2727@gmail.com', 'Mail ID sharmarajat2727@gmail.com copied')"
+                    class="shrink-0 rounded-xl border border-gold/45 bg-surface px-3.5 py-2 text-xs font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                    Copy Mail
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3">
+                <a
+                  href="https://wa.me/918894412727?text=Hello%20Rajat%20Sharma%2C%20I%20viewed%20your%20digital%20profile%20and%20would%20like%20to%20connect."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-xl border border-gold/40 bg-elevated px-4 py-2.5 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold sm:text-sm">
+                  <svg class="h-4 w-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                  </svg>
+                  WhatsApp (8894412727)
+                </a>
+
+                <button
+                  type="button"
+                  onclick="downloadVCard()"
+                  class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-surface px-4 py-2.5 text-xs font-medium text-muted transition hover:border-gold/50 hover:text-cream sm:text-sm">
+                  Download .vcf
+                </button>
+              </div>
+
+              <!-- Clear English Note explaining preview/browser call & mail behavior -->
+              <p class="text-xs leading-relaxed text-muted">
+                Note: Preview and browser windows do not automatically launch a phone dialer or email client, so <strong class="text-cream">8894412727</strong> and <strong class="text-gold">sharmarajat2727@gmail.com</strong> are displayed directly here—use the copy buttons to copy and dial or email easily.
+              </p>
+            </div>
+
+            <!-- Social & Creator Links (LinkedIn, Instagram, YouTube) -->
+            <div class="flex flex-wrap gap-2.5 pt-1">
+              <a
+                href="https://www.linkedin.com/in/rajat-sharma-talks"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/12 bg-surface px-3.5 py-2 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold">
+                <span class="flex h-5 w-5 items-center justify-center rounded-md bg-gold/15 text-[11px] font-bold text-gold">in</span>
+                LinkedIn
+                <span class="text-muted">↗</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/officialrajattalks/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/12 bg-surface px-3.5 py-2 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold">
+                <span class="flex h-5 w-5 items-center justify-center rounded-md bg-gold/15 text-[11px] font-bold text-gold">IG</span>
+                Instagram (@officialrajattalks)
+                <span class="text-muted">↗</span>
+              </a>
+
+              <a
+                href="https://www.youtube.com/@RajatTalks"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/12 bg-surface px-3.5 py-2 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold">
+                <span class="flex h-5 w-5 items-center justify-center rounded-md bg-gold/15 text-[11px] font-bold text-gold">▶</span>
+                YouTube (Rajat Talks)
+                <span class="text-muted">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Executive Avatar Card (Linked to ./profile.PNG) -->
+          <div class="animate-fade-up lg:col-span-5">
+            <div class="exec-card relative rounded-3xl p-4 sm:p-5">
+              <div class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-gold/25 bg-surface">
+                <img
+                  id="heroPortraitImg"
+                  src="./profile.PNG"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x1000/1b1e26/d4af37?text=RAJAT+SHARMA%0AOperations+Manager+%E2%80%A2+Aley+Group';"
+                  alt="Rajat Sharma — Operations Manager at Aley Group"
+                  class="h-full w-full object-cover object-center transition duration-500 hover:scale-105"
+                />
+
+                <div class="absolute top-3.5 left-3.5 rounded-full border border-white/15 bg-obsidian/80 px-3 py-1 text-[11px] font-semibold text-cream backdrop-blur-md">
+                  Executive Portrait
+                </div>
+
+                <button
+                  type="button"
+                  onclick="triggerPhotoUpload('heroPortraitImg', 'Hero Portrait')"
+                  class="absolute top-3.5 right-3.5 inline-flex items-center gap-1.5 rounded-xl border border-gold/50 bg-obsidian/85 px-3 py-1.5 text-xs font-semibold text-gold backdrop-blur-md transition hover:bg-gold hover:text-obsidian">
+                  <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  Upload / Replace Avatar
+                </button>
+
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-obsidian via-obsidian/85 to-transparent p-4 pt-10">
+                  <p class="font-serif text-xl font-bold text-cream">Rajat Sharma</p>
+                  <p class="text-xs text-gold">Operations Manager, Aley Group • PRO, Red Drops Blood Society</p>
+                </div>
+              </div>
+
+              <div class="mt-4 grid grid-cols-2 gap-2.5 text-xs">
+                <div class="rounded-xl border border-white/10 bg-obsidian/70 p-3">
+                  <span class="block text-[10px] tracking-wider text-muted uppercase">Contact No.</span>
+                  <span class="mt-0.5 block font-semibold text-cream">8894412727</span>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-obsidian/70 p-3">
+                  <span class="block text-[10px] tracking-wider text-muted uppercase">Mail ID</span>
+                  <span class="mt-0.5 block truncate font-semibold text-gold">sharmarajat2727@gmail.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider mx-auto max-w-7xl"></div>
+
+    <!-- =========================================================
+         VENTURES & NGO SECTION (FILTERABLE)
+    ========================================================== -->
+    <section id="ventures" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-2xl space-y-2">
+            <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
+              Aley Group Portfolio &amp; Community Impact
+            </span>
+            <h2 class="font-serif text-3xl font-bold text-cream sm:text-4xl">
+              Industries, Brands &amp; Red Drops Blood Society
+            </h2>
+            <p class="text-sm text-muted sm:text-base">
+              Explore Rajat Sharma&apos;s operational leadership across Aley Group enterprises and brands along with PRO outreach at Red Drops Blood Society.
+            </p>
+          </div>
+
+          <!-- Venture Filter Tabs -->
+          <div id="ventureFilters" class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              data-venture-filter="all"
+              onclick="filterVentures('all')"
+              class="venture-filter-btn rounded-xl bg-gold px-3.5 py-2 text-xs font-semibold text-obsidian transition">
+              All (7)
+            </button>
+            <button
+              type="button"
+              data-venture-filter="industrial"
+              onclick="filterVentures('industrial')"
+              class="venture-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Industrial &amp; Packaging
+            </button>
+            <button
+              type="button"
+              data-venture-filter="brand"
+              onclick="filterVentures('brand')"
+              class="venture-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Style &amp; Kidswear
+            </button>
+            <button
+              type="button"
+              data-venture-filter="ngo"
+              onclick="filterVentures('ngo')"
+              class="venture-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Red Drops NGO
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- 1. Aley Group of Industries -->
+          <article data-venture-cat="industrial" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Industrial Group
+                </span>
+                <span class="text-xs font-medium text-muted">01</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                Aley Group of Industries
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Core industrial umbrella overseeing cross-unit operations, workflow discipline, vendor coordination, and scalable execution across group businesses.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Operations Manager</span>
+              <span class="font-semibold text-gold">Aley Group</span>
+            </div>
+          </article>
+
+          <!-- 2. Homeo Pack Private Limited -->
+          <article data-venture-cat="industrial" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Packaging Enterprise
+                </span>
+                <span class="text-xs font-medium text-muted">02</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                Homeo Pack Private Limited
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Structured packaging operations focused on reliable quality standards, timely production runs, and smooth dispatch coordination.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Packaging &amp; Dispatch</span>
+              <span class="font-semibold text-gold">Pvt. Ltd.</span>
+            </div>
+          </article>
+
+          <!-- 3. Modern Plastic -->
+          <article data-venture-cat="industrial" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Plastic &amp; Moulding
+                </span>
+                <span class="text-xs font-medium text-muted">03</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                Modern Plastic
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Focused on consistent plastic and moulded product operations, material planning, batch readiness, and dependable turnaround.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Manufacturing Ops</span>
+              <span class="font-semibold text-gold">Modern Plastic</span>
+            </div>
+          </article>
+
+          <!-- 4. Ahil Industries -->
+          <article data-venture-cat="industrial" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Industrial Unit
+                </span>
+                <span class="text-xs font-medium text-muted">04</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                Ahil Industries
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Industrial vertical supported through daily operational coordination, resource alignment, quality checks, and punctual fulfillment.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Process Execution</span>
+              <span class="font-semibold text-gold">Ahil Industries</span>
+            </div>
+          </article>
+
+          <!-- 5. The Style Zone -->
+          <article data-venture-cat="brand" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Style &amp; Apparel
+                </span>
+                <span class="text-xs font-medium text-muted">05</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                The Style Zone
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Contemporary apparel and style line managed with attention to collection flow, stock movement, presentation, and retail readiness.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Brand &amp; Merchandising</span>
+              <span class="font-semibold text-gold">The Style Zone</span>
+            </div>
+          </article>
+
+          <!-- 6. Stripling Paris -->
+          <article data-venture-cat="brand" class="venture-card exec-card flex flex-col justify-between rounded-2xl p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-gold/30 bg-gold/10 px-2.5 py-1 text-[11px] font-semibold text-gold">
+                  Kidswear Brand
+                </span>
+                <span class="text-xs font-medium text-muted">06</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-cream">
+                Stripling Paris
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                Kidswear label focused on comfort, thoughtful styling, fabric quality, and dependable supply for modern families.
+              </p>
+            </div>
+            <div class="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-xs">
+              <span class="font-medium text-cream/85">Kidswear Label</span>
+              <span class="font-semibold text-gold">Stripling Paris</span>
+            </div>
+          </article>
+
+          <!-- 7. Red Drops Blood Society -->
+          <article data-venture-cat="ngo" class="venture-card exec-card flex flex-col justify-between rounded-2xl border-crimson/35 p-6 sm:col-span-2 lg:col-span-3">
+            <div class="grid items-center gap-6 md:grid-cols-12">
+              <div class="space-y-2 md:col-span-8">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-lg border border-crimson/45 bg-crimson/15 px-2.5 py-1 text-[11px] font-semibold text-cream">
+                    NGO &amp; Social Impact
+                  </span>
+                  <span class="text-xs font-semibold text-crimson">Public Relations Officer (PRO)</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-cream">
+                  Red Drops Blood Society
+                </h3>
+                <p class="text-sm leading-relaxed text-muted">
+                  Serving as PRO at Red Drops Blood Society to strengthen donor networks, public awareness, community drives, and timely blood coordination for patients in need.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 md:col-span-4 md:justify-end">
+                <div class="rounded-xl border border-crimson/40 bg-obsidian/80 px-3.5 py-2 text-xs">
+                  <span class="block text-[10px] text-muted uppercase">PRO Contact No.</span>
+                  <span class="font-bold text-cream">8894412727</span>
+                </div>
+                <button
+                  type="button"
+                  onclick="copyText('8894412727', 'PRO Contact 8894412727 copied')"
+                  class="inline-flex items-center gap-1.5 rounded-xl bg-crimson px-4 py-2.5 text-xs font-semibold text-white transition hover:opacity-90">
+                  Copy No.
+                </button>
+                <a
+                  href="https://wa.me/918894412727?text=Hello%20Rajat%2C%20connecting%20regarding%20Red%20Drops%20Blood%20Society."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-obsidian/80 px-4 py-2.5 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold">
+                  WhatsApp NGO Desk
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider mx-auto max-w-7xl"></div>
+
+    <!-- =========================================================
+         RAJAT TALKS & NETWORKING SECTION
+    ========================================================== -->
+    <section id="rajat-talks" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="exec-card rounded-3xl p-6 sm:p-10">
+          <div class="grid items-center gap-8 lg:grid-cols-12">
+            <div class="space-y-4 lg:col-span-7">
+              <span class="inline-flex items-center gap-2 rounded-full border border-gold/35 bg-obsidian px-3.5 py-1 text-xs font-semibold text-gold">
+                Creator &amp; Networking Brand • Rajat Talks
+              </span>
+              <h2 class="font-serif text-3xl font-bold text-cream sm:text-4xl">
+                Rajat Talks (@officialrajattalks)
+              </h2>
+              <p class="text-sm leading-relaxed text-muted sm:text-base">
+                Sharing candid perspectives on business operations, career growth, mindset, and real-world leadership while connecting professionals, founders, and creators into a stronger network.
+              </p>
+
+              <div class="grid gap-3 pt-2 sm:grid-cols-3">
+                <a
+                  href="https://www.instagram.com/officialrajattalks/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-2xl border border-white/10 bg-obsidian/80 p-4 transition hover:border-gold">
+                  <p class="text-xs font-semibold text-gold">Instagram</p>
+                  <p class="mt-1 text-sm font-bold text-cream">@officialrajattalks</p>
+                  <p class="mt-1 text-[11px] text-muted">Reels &amp; daily updates ↗</p>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/rajat-sharma-talks"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-2xl border border-white/10 bg-obsidian/80 p-4 transition hover:border-gold">
+                  <p class="text-xs font-semibold text-gold">LinkedIn</p>
+                  <p class="mt-1 text-sm font-bold text-cream">Rajat Sharma</p>
+                  <p class="mt-1 text-[11px] text-muted">Network &amp; industry insights ↗</p>
+                </a>
+
+                <a
+                  href="https://www.youtube.com/@RajatTalks"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-2xl border border-white/10 bg-obsidian/80 p-4 transition hover:border-gold">
+                  <p class="text-xs font-semibold text-gold">YouTube</p>
+                  <p class="mt-1 text-sm font-bold text-cream">Rajat Talks</p>
+                  <p class="mt-1 text-[11px] text-muted">Talks &amp; episodes ↗</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="relative aspect-[16/11] w-full overflow-hidden rounded-2xl border border-gold/25 bg-surface">
+                <img
+                  id="talksSpotlightImg"
+                  src="https://placehold.co/900x620/14161b/e8c558?text=RAJAT+TALKS%0A%40officialrajattalks"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x620/14161b/e8c558?text=Rajat+Talks';"
+                  alt="Rajat Talks Spotlight"
+                  class="h-full w-full object-cover"
+                />
+                <button
+                  type="button"
+                  onclick="triggerPhotoUpload('talksSpotlightImg', 'Rajat Talks Spotlight')"
+                  class="absolute top-3 right-3 inline-flex items-center gap-1.5 rounded-xl border border-gold/50 bg-obsidian/85 px-3 py-1.5 text-xs font-semibold text-gold backdrop-blur-md transition hover:bg-gold hover:text-obsidian">
+                  Replace Photo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider mx-auto max-w-7xl"></div>
+
+    <!-- =========================================================
+         PHOTO GALLERY WITH CATEGORY FILTERS & UPLOAD / REPLACE
+    ========================================================== -->
+    <section id="gallery" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+          <div>
+            <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
+              Visual Portfolio
+            </span>
+            <h2 class="mt-1 font-serif text-3xl font-bold text-cream sm:text-4xl">
+              Photos &amp; Highlights
+            </h2>
+            <p class="mt-1.5 text-sm text-muted">
+              Filter by category, click any image to view larger, or click <strong class="text-gold">Replace</strong> to upload your own photo.
+            </p>
+          </div>
+
+          <!-- Category Filters: All, Leadership, Operations, Red Drops NGO, Rajat Talks -->
+          <div id="galleryFilters" class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              data-gallery-filter="all"
+              onclick="filterGallery('all')"
+              class="gallery-filter-btn rounded-xl bg-gold px-3.5 py-2 text-xs font-semibold text-obsidian transition">
+              All
+            </button>
+            <button
+              type="button"
+              data-gallery-filter="leadership"
+              onclick="filterGallery('leadership')"
+              class="gallery-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Leadership
+            </button>
+            <button
+              type="button"
+              data-gallery-filter="operations"
+              onclick="filterGallery('operations')"
+              class="gallery-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Operations
+            </button>
+            <button
+              type="button"
+              data-gallery-filter="ngo"
+              onclick="filterGallery('ngo')"
+              class="gallery-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Red Drops NGO
+            </button>
+            <button
+              type="button"
+              data-gallery-filter="talks"
+              onclick="filterGallery('talks')"
+              class="gallery-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+              Rajat Talks
+            </button>
+          </div>
+        </div>
+
+        <div id="galleryGrid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Gallery 1: Leadership -->
+          <figure data-gallery-cat="leadership" class="gallery-item exec-card group overflow-hidden rounded-2xl p-2.5">
+            <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface">
+              <img
+                id="galleryImg1"
+                src="https://placehold.co/640x480/1b1e26/d4af37?text=Leadership+%E2%80%A2+Aley+Group"
+                onerror="this.onerror=null;this.src='https://placehold.co/640x480/1b1e26/d4af37?text=Leadership';"
+                alt="Leadership at Aley Group"
+                onclick="openLightbox(0)"
+                class="h-full w-full cursor-pointer object-cover transition duration-500 group-hover:scale-105"
+              />
+              <button
+                type="button"
+                onclick="triggerPhotoUpload('galleryImg1', 'Leadership Photo')"
+                class="absolute top-2 right-2 rounded-lg border border-gold/45 bg-obsidian/85 px-2.5 py-1 text-[11px] font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                Replace
+              </button>
+            </div>
+            <figcaption class="px-1.5 pt-2.5 pb-1">
+              <p class="text-xs font-semibold text-cream">Executive Leadership</p>
+              <p class="text-[11px] text-muted">Leadership • Aley Group</p>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 2: Operations -->
+          <figure data-gallery-cat="operations" class="gallery-item exec-card group overflow-hidden rounded-2xl p-2.5">
+            <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface">
+              <img
+                id="galleryImg2"
+                src="https://placehold.co/640x480/1b1e26/f5f2eb?text=Operations+%E2%80%A2+Homeo+Pack+%26+Modern+Plastic"
+                onerror="this.onerror=null;this.src='https://placehold.co/640x480/1b1e26/f5f2eb?text=Operations';"
+                alt="Operations across Aley Group"
+                onclick="openLightbox(1)"
+                class="h-full w-full cursor-pointer object-cover transition duration-500 group-hover:scale-105"
+              />
+              <button
+                type="button"
+                onclick="triggerPhotoUpload('galleryImg2', 'Operations Photo')"
+                class="absolute top-2 right-2 rounded-lg border border-gold/45 bg-obsidian/85 px-2.5 py-1 text-[11px] font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                Replace
+              </button>
+            </div>
+            <figcaption class="px-1.5 pt-2.5 pb-1">
+              <p class="text-xs font-semibold text-cream">Plant &amp; Brand Operations</p>
+              <p class="text-[11px] text-muted">Operations • Homeo Pack, Modern Plastic, Ahil, Style Zone, Stripling Paris</p>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 3: Red Drops NGO -->
+          <figure data-gallery-cat="ngo" class="gallery-item exec-card group overflow-hidden rounded-2xl p-2.5">
+            <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface">
+              <img
+                id="galleryImg3"
+                src="https://placehold.co/640x480/1b1418/f5f2eb?text=Red+Drops+Blood+Society"
+                onerror="this.onerror=null;this.src='https://placehold.co/640x480/1b1418/f5f2eb?text=Red+Drops+NGO';"
+                alt="Red Drops Blood Society NGO"
+                onclick="openLightbox(2)"
+                class="h-full w-full cursor-pointer object-cover transition duration-500 group-hover:scale-105"
+              />
+              <button
+                type="button"
+                onclick="triggerPhotoUpload('galleryImg3', 'Red Drops NGO Photo')"
+                class="absolute top-2 right-2 rounded-lg border border-gold/45 bg-obsidian/85 px-2.5 py-1 text-[11px] font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                Replace
+              </button>
+            </div>
+            <figcaption class="px-1.5 pt-2.5 pb-1">
+              <p class="text-xs font-semibold text-cream">Community &amp; Blood Drives</p>
+              <p class="text-[11px] text-muted">Red Drops NGO • PRO Outreach</p>
+            </figcaption>
+          </figure>
+
+          <!-- Gallery 4: Rajat Talks -->
+          <figure data-gallery-cat="talks" class="gallery-item exec-card group overflow-hidden rounded-2xl p-2.5">
+            <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface">
+              <img
+                id="galleryImg4"
+                src="https://placehold.co/640x480/1b1e26/e8c558?text=Rajat+Talks+%E2%80%A2+Network"
+                onerror="this.onerror=null;this.src='https://placehold.co/640x480/1b1e26/e8c558?text=Rajat+Talks';"
+                alt="Rajat Talks Sessions"
+                onclick="openLightbox(3)"
+                class="h-full w-full cursor-pointer object-cover transition duration-500 group-hover:scale-105"
+              />
+              <button
+                type="button"
+                onclick="triggerPhotoUpload('galleryImg4', 'Rajat Talks Photo')"
+                class="absolute top-2 right-2 rounded-lg border border-gold/45 bg-obsidian/85 px-2.5 py-1 text-[11px] font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                Replace
+              </button>
+            </div>
+            <figcaption class="px-1.5 pt-2.5 pb-1">
+              <p class="text-xs font-semibold text-cream">Conversations &amp; Creator Hub</p>
+              <p class="text-[11px] text-muted">Rajat Talks • @officialrajattalks</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- =======================================================
+             MULTI-PHOTO CAROUSEL GALLERY (LEFT / RIGHT BROWSE)
+        ======================================================== -->
+        <div id="multiPhotoCarousel" class="exec-card mt-12 rounded-3xl p-5 sm:p-7">
+          <div class="flex flex-col justify-between gap-4 border-b border-white/10 pb-5 sm:flex-row sm:items-center">
+            <div>
+              <span class="text-xs font-semibold tracking-[0.18em] text-gold uppercase">
+                Multi-Photo Showcase
+              </span>
+              <h3 class="mt-1 font-serif text-2xl font-bold text-cream">
+                Interactive Multi-Photo Album
+              </h3>
+              <p class="mt-1 text-xs text-muted sm:text-sm">
+                Upload multiple photos at once, add custom titles, and browse left or right through your album.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onclick="triggerMultiPhotoUpload()"
+                class="inline-flex items-center gap-1.5 rounded-xl bg-gold px-4 py-2.5 text-xs font-semibold text-obsidian shadow-goldGlow transition hover:bg-goldBright">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+                Add Multiple Photos
+              </button>
+              <button
+                type="button"
+                onclick="removeCurrentCarouselPhoto()"
+                class="inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-surface px-3.5 py-2.5 text-xs font-semibold text-muted transition hover:border-crimson/60 hover:text-cream">
+                Remove Current
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Slide Stage + Left / Right Controls -->
+          <div class="relative mt-6 overflow-hidden rounded-2xl border border-gold/25 bg-surface">
+            <div class="relative aspect-[16/9] max-h-[520px] w-full bg-obsidian/70">
+              <img
+                id="carouselActiveImg"
+                src="https://placehold.co/1200x675/1b1e26/d4af37?text=Rajat+Sharma+%E2%80%A2+Operations+%26+Leadership"
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x675/1b1e26/d4af37?text=Multi-Photo+Gallery';"
+                alt="Active gallery photo"
+                class="h-full w-full object-contain sm:object-cover"
+              />
+
+              <!-- Left / Previous Button -->
+              <button
+                type="button"
+                onclick="stepCarousel(-1)"
+                aria-label="Previous photo"
+                class="absolute top-1/2 left-3 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-gold/45 bg-obsidian/85 text-lg font-bold text-gold shadow-cardDepth backdrop-blur-md transition hover:scale-105 hover:bg-gold hover:text-obsidian sm:left-4">
+                ←
+              </button>
+
+              <!-- Right / Next Button -->
+              <button
+                type="button"
+                onclick="stepCarousel(1)"
+                aria-label="Next photo"
+                class="absolute top-1/2 right-3 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-gold/45 bg-obsidian/85 text-lg font-bold text-gold shadow-cardDepth backdrop-blur-md transition hover:scale-105 hover:bg-gold hover:text-obsidian sm:right-4">
+                →
+              </button>
+
+              <!-- Slide Counter Badge -->
+              <div
+                id="carouselCounterBadge"
+                class="absolute top-3 right-16 rounded-full border border-white/15 bg-obsidian/85 px-3 py-1 text-xs font-semibold text-cream backdrop-blur-md sm:right-20">
+                1 / 4
+              </div>
+            </div>
+
+            <!-- Caption & Quick Caption Editor -->
+            <div class="flex flex-col justify-between gap-3 border-t border-white/10 bg-elevated/80 px-4 py-3.5 sm:flex-row sm:items-center">
+              <div class="min-w-0">
+                <p id="carouselCaptionTitle" class="truncate text-sm font-semibold text-cream">
+                  Aley Group Operations &amp; Leadership
+                </p>
+                <p id="carouselCaptionMeta" class="text-xs text-muted">
+                  Use Left/Right arrows or click thumbnails below to switch photos
+                </p>
+              </div>
+              <div class="flex items-center gap-2">
+                <input
+                  id="carouselCaptionInput"
+                  type="text"
+                  placeholder="Edit photo caption..."
+                  oninput="updateCurrentCarouselCaption(this.value)"
+                  class="w-full rounded-xl border border-white/15 bg-obsidian/80 px-3 py-1.5 text-xs text-cream placeholder-muted/60 focus:border-gold focus:outline-none sm:w-56"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Thumbnail Strip for Direct Selection -->
+          <div id="carouselThumbnails" class="mt-4 flex gap-3 overflow-x-auto pb-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider mx-auto max-w-7xl"></div>
+
+    <!-- =========================================================
+         DIRECT CONTACT & SAVED DETAILS SECTION
+    ========================================================== -->
+    <section id="contact" class="py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:grid-cols-12">
+          <!-- Saved Contact Card -->
+          <div class="exec-card rounded-3xl p-6 sm:p-8 lg:col-span-6">
+            <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
+              Saved Contact Details
+            </span>
+            <h2 class="mt-2 font-serif text-3xl font-bold text-cream">
+              Contact Number &amp; Mail ID
+            </h2>
+            <p class="mt-2 text-sm text-muted">
+              Saved details for <strong class="text-cream">Rajat Sharma</strong>. Preview and browser windows do not launch a phone dialer or mail client automatically, so the contact number and mail ID are displayed directly for easy copying.
+            </p>
+
+            <div class="mt-6 space-y-3.5">
+              <!-- Contact Number Row -->
+              <div class="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-obsidian/80 p-4">
+                <div>
+                  <span class="block text-[11px] font-medium text-muted uppercase">Contact No.</span>
+                  <span class="mt-0.5 block text-base font-bold text-cream">8894412727</span>
+                </div>
+                <button
+                  type="button"
+                  onclick="copyText('8894412727', 'Contact number 8894412727 copied')"
+                  class="rounded-xl bg-gold px-4 py-2 text-xs font-semibold text-obsidian transition hover:bg-goldBright">
+                  Copy No.
+                </button>
+              </div>
+
+              <!-- Mail ID Row -->
+              <div class="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-obsidian/80 p-4">
+                <div class="min-w-0">
+                  <span class="block text-[11px] font-medium text-muted uppercase">Mail ID</span>
+                  <span class="mt-0.5 block truncate text-sm font-bold text-gold sm:text-base">sharmarajat2727@gmail.com</span>
+                </div>
+                <button
+                  type="button"
+                  onclick="copyText('sharmarajat2727@gmail.com', 'Mail ID sharmarajat2727@gmail.com copied')"
+                  class="shrink-0 rounded-xl border border-gold/40 bg-elevated px-4 py-2 text-xs font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                  Copy Mail ID
+                </button>
+              </div>
+
+              <!-- WhatsApp Row -->
+              <div class="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-obsidian/80 p-4">
+                <div>
+                  <span class="block text-[11px] font-medium text-muted uppercase">WhatsApp</span>
+                  <span class="mt-0.5 block text-base font-bold text-cream">8894412727</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onclick="copyText('8894412727', 'WhatsApp number 8894412727 copied')"
+                    class="rounded-xl border border-white/15 bg-elevated px-3 py-2 text-xs font-semibold text-cream transition hover:border-gold hover:text-gold">
+                    Copy
+                  </button>
+                  <a
+                    href="https://wa.me/918894412727"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="rounded-xl border border-gold/40 bg-gold/15 px-3.5 py-2 text-xs font-semibold text-gold transition hover:bg-gold hover:text-obsidian">
+                    WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <button
+                type="button"
+                onclick="downloadVCard()"
+                class="flex-1 rounded-xl bg-gold px-4 py-3 text-center text-sm font-semibold text-obsidian shadow-goldGlow transition hover:bg-goldBright">
+                Download vCard (.vcf)
+              </button>
+              <button
+                type="button"
+                onclick="copyProfileLink()"
+                class="flex-1 rounded-xl border border-white/15 bg-elevated px-4 py-3 text-center text-sm font-semibold text-muted transition hover:border-gold/50 hover:text-cream">
+                Copy Profile Link
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Message & Copy Builder -->
+          <div class="exec-card rounded-3xl p-6 sm:p-8 lg:col-span-6">
+            <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
+              Network &amp; Collaboration
+            </span>
+            <h3 class="mt-2 font-serif text-2xl font-bold text-cream sm:text-3xl">
+              Prepare Note to Copy or Send
+            </h3>
+            <p class="mt-2 text-sm text-muted">
+              Write your message and click <strong class="text-cream">Copy Note for Mail</strong> to copy and paste into your email to <strong class="text-gold">sharmarajat2727@gmail.com</strong>, or send directly via WhatsApp to <strong class="text-cream">8894412727</strong>.
+            </p>
+
+            <form id="quickConnectForm" onsubmit="handleQuickConnect(event)" class="mt-6 space-y-4">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="senderName" class="mb-1.5 block text-xs font-semibold text-cream">
+                    Your Name *
+                  </label>
+                  <input
+                    id="senderName"
+                    type="text"
+                    required
+                    placeholder="Enter your name"
+                    class="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-2.5 text-sm text-cream placeholder-muted/60 focus:border-gold focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label for="senderPhone" class="mb-1.5 block text-xs font-semibold text-cream">
+                    Phone / Company
+                  </label>
+                  <input
+                    id="senderPhone"
+                    type="text"
+                    placeholder="Your phone or organization"
+                    class="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-2.5 text-sm text-cream placeholder-muted/60 focus:border-gold focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="connectTopic" class="mb-1.5 block text-xs font-semibold text-cream">
+                  Topic
+                </label>
+                <select
+                  id="connectTopic"
+                  class="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-2.5 text-sm text-cream focus:border-gold focus:outline-none">
+                  <option value="Aley Group Operations">Aley Group Operations</option>
+                  <option value="Homeo Pack / Modern Plastic / Ahil Industries">Homeo Pack / Modern Plastic / Ahil Industries</option>
+                  <option value="The Style Zone / Stripling Paris">The Style Zone / Stripling Paris (Kidswear)</option>
+                  <option value="Rajat Talks (@officialrajattalks)">Rajat Talks (@officialrajattalks)</option>
+                  <option value="Red Drops Blood Society (PRO)">Red Drops Blood Society (PRO)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="senderMessage" class="mb-1.5 block text-xs font-semibold text-cream">
+                  Message *
+                </label>
+                <textarea
+                  id="senderMessage"
+                  rows="3"
+                  required
+                  placeholder="Write your message..."
+                  class="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-2.5 text-sm text-cream placeholder-muted/60 focus:border-gold focus:outline-none"></textarea>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-1">
+                <button
+                  type="submit"
+                  class="flex-1 rounded-xl bg-gold px-5 py-3 text-sm font-semibold text-obsidian shadow-goldGlow transition hover:bg-goldBright">
+                  Send via WhatsApp
+                </button>
+                <button
+                  type="button"
+                  onclick="copyFormattedNote()"
+                  class="flex-1 rounded-xl border border-gold/40 bg-surface px-5 py-3 text-center text-sm font-semibold text-cream transition hover:border-gold hover:text-gold">
+                  Copy Note for Mail
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-surface/70 py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center text-xs text-muted sm:flex-row sm:text-left sm:px-6 lg:px-8">
+      <div>
+        <p class="font-serif text-sm font-bold text-cream">Rajat Sharma</p>
+        <p class="mt-0.5">
+          Operations Manager — Aley Group • Rajat Talks • PRO — Red Drops Blood Society
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <button
+          type="button"
+          onclick="copyText('8894412727', 'Contact number 8894412727 copied')"
+          class="font-medium text-cream hover:text-gold">
+          8894412727
+        </button>
+        <span>•</span>
+        <button
+          type="button"
+          onclick="copyText('sharmarajat2727@gmail.com', 'Mail ID sharmarajat2727@gmail.com copied')"
+          class="font-medium text-gold hover:underline">
+          sharmarajat2727@gmail.com
+        </button>
+        <span>•</span>
+        <span>© <span id="yearSpan">2026</span> Rajat Sharma</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div
+    id="lightboxModal"
+    role="dialog"
+    aria-modal="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/90 p-4 backdrop-blur-md">
+    <div class="exec-card relative w-full max-w-3xl overflow-hidden rounded-3xl p-4 sm:p-6">
+      <div class="flex items-center justify-between gap-4 pb-3">
+        <div>
+          <p id="lightboxTitle" class="font-serif text-lg font-bold text-cream"></p>
+          <p id="lightboxSubtitle" class="text-xs text-gold"></p>
+        </div>
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          aria-label="Close photo viewer"
+          class="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-surface text-cream transition hover:border-gold hover:text-gold">
+          ✕
+        </button>
+      </div>
+      <div class="overflow-hidden rounded-2xl border border-white/10 bg-surface">
+        <img id="lightboxImg" src="" alt="" class="max-h-[70vh] w-full object-contain" />
+      </div>
+      <div class="mt-4 flex items-center justify-between">
+        <button
+          type="button"
+          onclick="stepLightbox(-1)"
+          class="rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-medium text-cream hover:border-gold hover:text-gold">
+          Previous
+        </button>
+        <span id="lightboxCounter" class="text-xs text-muted">1 / 4</span>
+        <button
+          type="button"
+          onclick="stepLightbox(1)"
+          class="rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-medium text-cream hover:border-gold hover:text-gold">
+          Next
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Box -->
+  <div
+    id="toastBox"
+    role="status"
+    aria-live="polite"
+    class="fixed right-4 bottom-4 z-50 hidden max-w-sm rounded-2xl border border-gold/45 bg-elevated px-4 py-3 text-xs font-semibold text-cream shadow-goldGlow">
+    <div class="flex items-center gap-2.5">
+      <span class="h-2 w-2 rounded-full bg-gold"></span>
+      <span id="toastMessage">Copied</span>
+    </div>
+  </div>
+
+  <script>
+    const PROFILE_DATA = {
+      fullName: 'Rajat Sharma',
+      phoneDisplay: '8894412727',
+      phoneE164: '+918894412727',
+      whatsappNumber: '918894412727',
+      email: 'sharmarajat2727@gmail.com',
+      linkedin: 'https://www.linkedin.com/in/rajat-sharma-talks',
+      instagram: 'https://www.instagram.com/officialrajattalks/',
+      youtube: 'https://www.youtube.com/@RajatTalks',
+      ventures:
+        'Aley Group of Industries, Homeo Pack Private Limited, Modern Plastic, Ahil Industries, The Style Zone, Stripling Paris',
+    };
+
+    let activeUploadTargetImgId = null;
+    let activeUploadLabel = 'Photo';
+    let currentLightboxIndex = 0;
+
+    // Multi-photo carousel state with default sample slides (replaceable & expandable with multiple uploads)
+    let carouselSlides = [
+      {
+        src: 'https://placehold.co/1200x675/1b1e26/d4af37?text=Rajat+Sharma+%E2%80%A2+Aley+Group+Operations',
+        title: 'Aley Group Operations & Leadership',
+      },
+      {
+        src: 'https://placehold.co/1200x675/1b1e26/f5f2eb?text=Homeo+Pack+%E2%80%A2+Modern+Plastic+%E2%80%A2+Ahil+Industries',
+        title: 'Industrial & Packaging Units',
+      },
+      {
+        src: 'https://placehold.co/1200x675/1b1e26/e8c558?text=The+Style+Zone+%26+Stripling+Paris+%28Kidswear%29',
+        title: 'The Style Zone & Stripling Paris Collection',
+      },
+      {
+        src: 'https://placehold.co/1200x675/1b1418/f5f2eb?text=Red+Drops+Blood+Society+%26+Rajat+Talks',
+        title: 'Red Drops Blood Society & Rajat Talks',
+      },
+    ];
+    let currentCarouselIndex = 0;
+
+    function showToast(message) {
+      const box = document.getElementById('toastBox');
+      const msgEl = document.getElementById('toastMessage');
+      if (!box || !msgEl) return;
+      msgEl.textContent = message;
+      box.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 2800);
+    }
+
+    function copyText(value, successLabel) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard
+          .writeText(value)
+          .then(() => showToast(successLabel || `Copied ${value}`))
+          .catch(() => fallbackCopy(value, successLabel));
+      } else {
+        fallbackCopy(value, successLabel);
+      }
+    }
+
+    function fallbackCopy(value, successLabel) {
+      try {
+        const area = document.createElement('textarea');
+        area.value = value;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.left = '-9999px';
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        document.body.removeChild(area);
+        showToast(successLabel || `Copied ${value}`);
+      } catch (err) {
+        showToast('Could not copy automatically');
+      }
+    }
+
+    function copyProfileLink() {
+      const url = window.location.href && window.location.href !== 'about:blank'
+        ? window.location.href
+        : 'https://rajatsharma2727.github.io/rajat-sharma-profile/';
+      copyText(url, 'Profile link copied');
+    }
+
+    function downloadVCard() {
+      try {
+        const vcardLines = [
+          'BEGIN:VCARD',
+          'VERSION:3.0',
+          'N:Sharma;Rajat;;;',
+          `FN:${PROFILE_DATA.fullName}`,
+          'ORG:Aley Group',
+          'TITLE:Operations Manager (Aley Group) | PRO (Red Drops Blood Society) | Rajat Talks',
+          `TEL;TYPE=CELL,VOICE:${PROFILE_DATA.phoneE164}`,
+          `TEL;TYPE=WORK,VOICE:${PROFILE_DATA.phoneE164}`,
+          `EMAIL;TYPE=PREF,INTERNET:${PROFILE_DATA.email}`,
+          `URL:${PROFILE_DATA.instagram}`,
+          `NOTE:Operations Manager at Aley Group (${PROFILE_DATA.ventures}). Creator of Rajat Talks (@officialrajattalks). PRO at Red Drops Blood Society.`,
+          'END:VCARD',
+        ].join('\r\n');
+
+        const blob = new Blob([vcardLines], { type: 'text/vcard;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'Rajat-Sharma.vcf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Rajat-Sharma.vcf downloaded');
+      } catch (err) {
+        showToast('Unable to download vCard in this preview');
+      }
+    }
+
+    function filterVentures(category) {
+      const cards = document.querySelectorAll('.venture-card');
+      const buttons = document.querySelectorAll('.venture-filter-btn');
+
+      buttons.forEach((btn) => {
+        const isActive = btn.getAttribute('data-venture-filter') === category;
+        btn.className = isActive
+          ? 'venture-filter-btn rounded-xl bg-gold px-3.5 py-2 text-xs font-semibold text-obsidian transition'
+          : 'venture-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream';
+      });
+
+      cards.forEach((card) => {
+        const cardCat = card.getAttribute('data-venture-cat');
+        if (category === 'all' || cardCat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function filterGallery(category) {
+      const items = document.querySelectorAll('.gallery-item');
+      const buttons = document.querySelectorAll('.gallery-filter-btn');
+
+      buttons.forEach((btn) => {
+        const isActive = btn.getAttribute('data-gallery-filter') === category;
+        btn.className = isActive
+          ? 'gallery-filter-btn rounded-xl bg-gold px-3.5 py-2 text-xs font-semibold text-obsidian transition'
+          : 'gallery-filter-btn rounded-xl border border-white/15 bg-surface px-3.5 py-2 text-xs font-semibold text-muted transition hover:border-gold/50 hover:text-cream';
+      });
+
+      items.forEach((item) => {
+        const itemCat = item.getAttribute('data-gallery-cat');
+        if (category === 'all' || itemCat === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    function triggerPhotoUpload(targetImgId, label) {
+      activeUploadTargetImgId = targetImgId;
+      activeUploadLabel = label || 'Photo';
+      const input = document.getElementById('photoUploadInput');
+      if (input) {
+        input.value = '';
+        input.click();
+      }
+    }
+
+    document.getElementById('photoUploadInput').addEventListener('change', function (e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file || !activeUploadTargetImgId) return;
+
+      if (!file.type.startsWith('image/')) {
+        showToast('Please select a valid image file');
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function (event) {
+        const dataUrl = event.target && event.target.result;
+        const targetImg = document.getElementById(activeUploadTargetImgId);
+        if (targetImg && dataUrl) {
+          targetImg.src = dataUrl;
+          const lbImg = document.getElementById('lightboxImg');
+          if (lbImg && !document.getElementById('lightboxModal').classList.contains('hidden')) {
+            lbImg.src = dataUrl;
+          }
+        }
+        showToast(`Updated ${activeUploadLabel}`);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // Trigger multi-file selection for adding multiple photos to the carousel gallery
+    function triggerMultiPhotoUpload() {
+      const input = document.getElementById('multiPhotoUploadInput');
+      if (input) {
+        input.value = '';
+        input.click();
+      }
+    }
+
+    document.getElementById('multiPhotoUploadInput').addEventListener('change', function (e) {
+      const files = Array.from(e.target.files || []).filter((f) => f.type.startsWith('image/'));
+      if (!files.length) {
+        showToast('Please select one or more image files');
+        return;
+      }
+
+      const startIndex = carouselSlides.length;
+      const readPromises = files.map(
+        (file, idx) =>
+          new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              const cleanTitle = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]+/g, ' ').trim();
+              resolve({
+                src: ev.target && ev.target.result ? ev.target.result : '',
+                title: cleanTitle || `Uploaded Photo ${startIndex + idx + 1}`,
+              });
+            };
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(file);
+          })
+      );
+
+      Promise.all(readPromises).then((addedSlides) => {
+        const validSlides = addedSlides.filter((s) => s && s.src);
+        if (!validSlides.length) {
+          showToast('Could not load selected images');
+          return;
+        }
+        carouselSlides = carouselSlides.concat(validSlides);
+        currentCarouselIndex = startIndex;
+        renderCarousel();
+        showToast(`Added ${validSlides.length} photo${validSlides.length > 1 ? 's' : ''} to gallery`);
+      });
+    });
+
+    function stepCarousel(delta) {
+      if (!carouselSlides.length) return;
+      const len = carouselSlides.length;
+      currentCarouselIndex = (currentCarouselIndex + delta + len) % len;
+      renderCarousel();
+    }
+
+    function selectCarouselSlide(index) {
+      if (index < 0 || index >= carouselSlides.length) return;
+      currentCarouselIndex = index;
+      renderCarousel();
+    }
+
+    function updateCurrentCarouselCaption(newCaption) {
+      if (!carouselSlides.length) return;
+      carouselSlides[currentCarouselIndex].title = newCaption;
+      const titleEl = document.getElementById('carouselCaptionTitle');
+      if (titleEl) {
+        titleEl.textContent = newCaption.trim() || `Photo ${currentCarouselIndex + 1}`;
+      }
+      renderThumbnailsOnly();
+    }
+
+    function removeCurrentCarouselPhoto() {
+      if (carouselSlides.length <= 1) {
+        showToast('Keep at least one photo or upload new photos first');
+        return;
+      }
+      carouselSlides.splice(currentCarouselIndex, 1);
+      if (currentCarouselIndex >= carouselSlides.length) {
+        currentCarouselIndex = carouselSlides.length - 1;
+      }
+      renderCarousel();
+      showToast('Photo removed from album');
+    }
+
+    function renderThumbnailsOnly() {
+      const thumbContainer = document.getElementById('carouselThumbnails');
+      if (!thumbContainer) return;
+      thumbContainer.innerHTML = '';
+
+      carouselSlides.forEach((slide, idx) => {
+        const isCurrent = idx === currentCarouselIndex;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectCarouselSlide(idx);
+        btn.className = isCurrent
+          ? 'group relative h-16 w-24 shrink-0 overflow-hidden rounded-xl border-2 border-gold bg-surface transition'
+          : 'group relative h-16 w-24 shrink-0 overflow-hidden rounded-xl border border-white/15 bg-surface opacity-70 transition hover:border-gold/60 hover:opacity-100';
+
+        const img = document.createElement('img');
+        img.src = slide.src;
+        img.alt = slide.title || `Photo ${idx + 1}`;
+        img.className = 'h-full w-full object-cover';
+
+        btn.appendChild(img);
+        thumbContainer.appendChild(btn);
+      });
+    }
+
+    function renderCarousel() {
+      const activeImg = document.getElementById('carouselActiveImg');
+      const badgeEl = document.getElementById('carouselCounterBadge');
+      const titleEl = document.getElementById('carouselCaptionTitle');
+      const captionInput = document.getElementById('carouselCaptionInput');
+
+      if (!carouselSlides.length) return;
+      const slide = carouselSlides[currentCarouselIndex];
+
+      if (activeImg) {
+        activeImg.src = slide.src;
+        activeImg.alt = slide.title || `Photo ${currentCarouselIndex + 1}`;
+      }
+      if (badgeEl) {
+        badgeEl.textContent = `${currentCarouselIndex + 1} / ${carouselSlides.length}`;
+      }
+      if (titleEl) {
+        titleEl.textContent = slide.title || `Photo ${currentCarouselIndex + 1}`;
+      }
+      if (captionInput && document.activeElement !== captionInput) {
+        captionInput.value = slide.title || '';
+      }
+
+      renderThumbnailsOnly();
+    }
+
+    const GALLERY_META = [
+      {
+        imgId: 'galleryImg1',
+        title: 'Executive Leadership',
+        subtitle: 'Leadership • Aley Group — Rajat Sharma',
+      },
+      {
+        imgId: 'galleryImg2',
+        title: 'Plant & Brand Operations',
+        subtitle: 'Operations • Homeo Pack, Modern Plastic, Ahil, Style Zone, Stripling Paris',
+      },
+      {
+        imgId: 'galleryImg3',
+        title: 'Community & Blood Drives',
+        subtitle: 'Red Drops NGO • PRO Outreach',
+      },
+      {
+        imgId: 'galleryImg4',
+        title: 'Conversations & Creator Hub',
+        subtitle: 'Rajat Talks • @officialrajattalks',
+      },
+    ];
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      renderLightbox();
+      const modal = document.getElementById('lightboxModal');
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function stepLightbox(delta) {
+      const total = GALLERY_META.length;
+      currentLightboxIndex = (currentLightboxIndex + delta + total) % total;
+      renderLightbox();
+    }
+
+    function renderLightbox() {
+      const meta = GALLERY_META[currentLightboxIndex];
+      const sourceImg = document.getElementById(meta.imgId);
+      const lbImg = document.getElementById('lightboxImg');
+      const lbTitle = document.getElementById('lightboxTitle');
+      const lbSub = document.getElementById('lightboxSubtitle');
+      const lbCounter = document.getElementById('lightboxCounter');
+
+      if (sourceImg && lbImg) {
+        lbImg.src = sourceImg.src;
+        lbImg.alt = meta.title;
+      }
+      if (lbTitle) lbTitle.textContent = meta.title;
+      if (lbSub) lbSub.textContent = meta.subtitle;
+      if (lbCounter) lbCounter.textContent = `${currentLightboxIndex + 1} / ${GALLERY_META.length}`;
+    }
+
+    document.getElementById('lightboxModal').addEventListener('click', function (e) {
+      if (e.target === this) closeLightbox();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      const modal = document.getElementById('lightboxModal');
+      if (modal && !modal.classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') stepLightbox(1);
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+        return;
+      }
+
+      // Allow left/right arrow navigation for the multi-photo carousel when not typing in an input/textarea
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        if (e.key === 'ArrowRight') stepCarousel(1);
+        if (e.key === 'ArrowLeft') stepCarousel(-1);
+      }
+    });
+
+    function buildFormattedMessage() {
+      const name = document.getElementById('senderName').value.trim();
+      const phoneOrOrg = document.getElementById('senderPhone').value.trim();
+      const topic = document.getElementById('connectTopic').value;
+      const msg = document.getElementById('senderMessage').value.trim();
+
+      return [
+        `To: ${PROFILE_DATA.email}`,
+        'Hello Rajat Sharma,',
+        `Name: ${name || 'Visitor'}`,
+        phoneOrOrg ? `Phone / Org: ${phoneOrOrg}` : null,
+        `Topic: ${topic}`,
+        `Message: ${msg}`,
+      ]
+        .filter(Boolean)
+        .join('\n');
+    }
+
+    function copyFormattedNote() {
+      const name = document.getElementById('senderName').value.trim();
+      const msg = document.getElementById('senderMessage').value.trim();
+      if (!name || !msg) {
+        showToast('Please enter your name and message first');
+        return;
+      }
+      copyText(buildFormattedMessage(), 'Note copied — paste into your mail to sharmarajat2727@gmail.com');
+    }
+
+    function handleQuickConnect(event) {
+      event.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const msg = document.getElementById('senderMessage').value.trim();
+      if (!name || !msg) {
+        showToast('Please enter your name and message');
+        return;
+      }
+      const encoded = encodeURIComponent(buildFormattedMessage());
+      const waUrl = `https://wa.me/${PROFILE_DATA.whatsappNumber}?text=${encoded}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp for 8894412727');
+    }
+
+    const yearEl = document.getElementById('yearSpan');
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+
+    renderCarousel();
+  </script>
+</body>
+</html>
